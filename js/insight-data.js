@@ -186,7 +186,7 @@ window.MAPI_INSIGHTS = [
   {
     "id": "instagram-Df_ff-pml8u",
     "title": "노트북은 AI, 향수는 친구? 소비 맥락에 따라 달라지는 추천 선호",
-    "category": "pricing",
+    "category": "ai",
     "author": "60기 김효빈",
     "paperTitle": "Artificial Intelligence in Utilitarian vs. Hedonic Contexts: The “Word-of-Machine” Effect",
     "paperAuthors": "C. Longoni & L. Cian",
@@ -194,6 +194,19 @@ window.MAPI_INSIGHTS = [
     "image": "",
     "instagramUrl": "https://www.instagram.com/p/Df_ff-pml8u/",
     "publishedAt": "2026-11-20",
+    "isPublished": true
+  },
+  {
+    "id": "instagram-DgHWoQDGgrW",
+    "title": "콜라 한 캔이 세 캔으로? 구매 수량을 바꾸는 앵커링 효과",
+    "category": "pricing",
+    "author": "60기 이은빈",
+    "paperTitle": "An Anchoring and Adjustment Model of Purchase Quantity Decisions",
+    "paperAuthors": "B. Wansink, R. J. Kent & S. J. Hoch",
+    "paperYear": 1998,
+    "image": "",
+    "instagramUrl": "https://www.instagram.com/p/DgHWoQDGgrW/",
+    "publishedAt": "2026-11-24",
     "isPublished": true
   }
 ];
