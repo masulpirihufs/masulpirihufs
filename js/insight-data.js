@@ -208,5 +208,57 @@ window.MAPI_INSIGHTS = [
     "instagramUrl": "https://www.instagram.com/p/DgHWoQDGgrW/",
     "publishedAt": "2026-11-24",
     "isPublished": true
+  },
+  {
+    "id": "instagram-DgcKEmDmjai",
+    "title": "맛집 추천은 AI, 진료는 사람? 의료 AI를 꺼리는 이유",
+    "category": "ai",
+    "author": "59기 이재연",
+    "paperTitle": "Resistance to Medical Artificial Intelligence",
+    "paperAuthors": "C. Longoni, A. Bonezzi & C. K. Morewedge",
+    "paperYear": 2019,
+    "image": "",
+    "instagramUrl": "https://www.instagram.com/p/DgcKEmDmjai/",
+    "publishedAt": "",
+    "isPublished": true
+  },
+  {
+    "id": "instagram-DgUNmJRGlb_",
+    "title": "AI 상담이라고 밝히면 구매율은 왜 떨어질까?",
+    "category": "ai",
+    "author": "60기 김민지",
+    "paperTitle": "Frontiers: Machines vs. Humans: The Impact of Artificial Intelligence Chatbot Disclosure on Customer Purchases",
+    "paperAuthors": "X. Luo, S. Tong, Z. Fang & Z. Qu",
+    "paperYear": 2019,
+    "image": "",
+    "instagramUrl": "https://www.instagram.com/p/DgUNmJRGlb_/",
+    "publishedAt": "",
+    "isPublished": true
+  },
+  {
+    "id": "instagram-DgXYzjMmmU6",
+    "title": "마케터가 생성형 AI를 쓰기 전에 따져야 할 두 가지",
+    "category": "ai",
+    "author": "60기 전승후",
+    "paperTitle": "How generative AI is shaping the future of marketing",
+    "paperAuthors": "D. Grewal, C. B. Satornino, T. Davenport & A. Guha",
+    "paperYear": 2025,
+    "image": "",
+    "instagramUrl": "https://www.instagram.com/p/DgXYzjMmmU6/",
+    "publishedAt": "",
+    "isPublished": true
+  },
+  {
+    "id": "instagram-DgZOGwrGvfr",
+    "title": "주가 예측은 AI, 소개팅은 사람? 과업에 따라 달라지는 AI 선호",
+    "category": "ai",
+    "author": "59기 오서나",
+    "paperTitle": "Task-Dependent Algorithm Aversion",
+    "paperAuthors": "N. Castelo, M. W. Bos & D. R. Lehmann",
+    "paperYear": 2019,
+    "image": "",
+    "instagramUrl": "https://www.instagram.com/p/DgZOGwrGvfr/",
+    "publishedAt": "",
+    "isPublished": true
   }
 ];
